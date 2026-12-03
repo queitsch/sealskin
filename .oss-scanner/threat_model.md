@@ -93,7 +93,10 @@
   way a session on a mesh profile reaches the internet, by that peer and as that peer, while the gateway's own
   egress stays what it was, since the traffic rides the tunnel it already has; the gateway takes such a node with
   LAN access off, so neither the exit node's network nor the gateway's own is a way around what the profile
-  grants; a template
+  grants; a route a peer advertises and the plane approves reaches a session as the mesh's own addresses do,
+  so a profile's reach is the mesh and what that plane's administrators route, and a gateway holds the
+  networks it serves ahead of the client's own routing rule, so no route the plane approves takes the
+  network the sessions are on or a hub's cluster away from them; a template
   editor sets none of the variables a store may not (`S6_*`, `LD_*`, `FILE__*`, `BASH_ENV`, `ENV`, `PATH`,
   `HOME`, `IFS`), nor deletes a template that holds one; a template's session limits take the place of its
   sessions' users' own, so a template editor neither sets nor changes them, nor deletes a template that sets one,
