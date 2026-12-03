@@ -88,7 +88,12 @@
   enrolls members of the administrator's mesh rather than one that spends a provider's connection, so a
   profile open to a user lets that user's session reach that mesh and the gateway holding the key reach
   the plane's relays on `443/tcp`, `3478/udp`, and, where the profile allows direct paths, outbound UDP
-  with the peer port open inbound, which is wider than the one endpoint the other kinds pin a gateway to; a template
+  with the peer port open inbound, which is wider than the one endpoint the other kinds pin a gateway to; a mesh
+  profile reaches the mesh and nothing else unless an administrator names an exit node on it, which is the one
+  way a session on a mesh profile reaches the internet, by that peer and as that peer, while the gateway's own
+  egress stays what it was, since the traffic rides the tunnel it already has; the gateway takes such a node with
+  LAN access off, so neither the exit node's network nor the gateway's own is a way around what the profile
+  grants; a template
   editor sets none of the variables a store may not (`S6_*`, `LD_*`, `FILE__*`, `BASH_ENV`, `ENV`, `PATH`,
   `HOME`, `IFS`), nor deletes a template that holds one; a template's session limits take the place of its
   sessions' users' own, so a template editor neither sets nor changes them, nor deletes a template that sets one,
